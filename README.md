@@ -1,1 +1,1 @@
-# odin-recipes
+Create a recipe for Odin Project assignment # odin-recipes
